@@ -40,18 +40,18 @@ const Home = () => {
                   </li>
 
                   <li className="nav-item">
-                    <Link className="nav-link active" to="/Contact">
+                    <Link className="nav-link active" to="/contact">
                       Contact
                     </Link>
                   </li>
 
                   <li className="nav-item">
-                    <Link className="nav-link active" to="/Ecommerce">
+                    <Link className="nav-link active" to="/ecommerce">
                       Shop
                     </Link>
                   </li>
                   <li className="nav-item">
-                    <Link className="nav-link active" to="/#">
+                    <Link className="nav-link active" to="">
                       Cart
                     </Link>
                   </li>
@@ -76,59 +76,60 @@ const Home = () => {
       {/* Nav End */}
 
       {/* carousel start */}
-      <div className="row mt-4">
-        <div
-            id="carouselExampleAutoplaying"
-            className="carousel slide mt-4"
-            data-bs-ride="carousel"
-        >
-            <div className="carousel-inner mt-2">
-            <div className="carousel-item active">
-                <img
-                src="images/Cream Minimalist.jpg"
-                className="d-block w-100"
-                alt="Fashion-over1"
-                />
-            </div>
-            <div className="carousel-item">
-                <img
-                src="images/Blue Ecommerce.jpg"
-                className="d-block w-100"
-                alt="Fashion-over2"
-                />
-            </div>
-            <div className="carousel-item">
-                <img
-                src="images/Colorful Lights.jpg"
-                className="d-block w-100"
-                alt="Fashion-over4"
-                />
-            </div>
-            </div>
-            <button
-            className="carousel-control-prev"
-            type="button"
-            data-bs-target="#carouselExampleAutoplaying"
-            data-bs-slide="prev"
-            >
-            <span className="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span className="visually-hidden">Previous</span>
-            </button>
-            <button
-            className="carousel-control-next"
-            type="button"
-            data-bs-target="#carouselExampleAutoplaying"
-            data-bs-slide="next"
-            >
-            <span className="carousel-control-next-icon" aria-hidden="true"></span>
-            <span className="visually-hidden">Next</span>
-            </button>
-        </div>
+<div className="row mt-4">
+  <div
+    id="carouselExampleAutoplaying"
+    className="carousel slide mt-4"
+    data-bs-ride="carousel"
+  >
+    <div className="carousel-inner mt-2">
+      <div className="carousel-item active">
+        <img
+          src={process.env.PUBLIC_URL + "/images/Cream Minimalist.jpg"}
+          className="d-block w-100"
+          alt="Fashion-over1"
+        />
       </div>
-      {/* carousel end */}
+      <div className="carousel-item">
+        <img
+          src={process.env.PUBLIC_URL + "/images/Blue Ecommerce.jpg"}
+          className="d-block w-100"
+          alt="Fashion-over2"
+        />
+      </div>
+      <div className="carousel-item">
+        <img
+          src={process.env.PUBLIC_URL + "/images/Colorful Lights.jpg"}
+          className="d-block w-100"
+          alt="Fashion-over4"
+        />
+      </div>
+    </div>
+    <button
+      className="carousel-control-prev"
+      type="button"
+      data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="prev"
+    >
+      <span className="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span className="visually-hidden">Previous</span>
+    </button>
+    <button
+      className="carousel-control-next"
+      type="button"
+      data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="next"
+    >
+      <span className="carousel-control-next-icon" aria-hidden="true"></span>
+      <span className="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+{/* carousel end */}
+
 
       {/* About section */}
-        <div className="row d-flex column-gap-4 justify-content-center mx-lg-4 py-5">
+<div className="row d-flex column-gap-4 justify-content-center mx-lg-4 py-5">
   <div className="col">
     <p className="fs-2 text-center text-lg-start text-success text-opacity-75">
       About Are Product
@@ -157,14 +158,14 @@ const Home = () => {
       </div>
     </div>
   </div>
-        </div>
-      {/* About section end */}
+</div>
+{/* About section end */}
 
-        {/* About jokky start */}
-        <div>
+{/* About jokky start */}
+<div>
   <p className="fs-2 text-center text-primary">About Jokky Store</p>
-        </div>
-        <div className="row py-2 mx-2 align-items-center">
+</div>
+<div className="row py-2 mx-2 align-items-center">
   <div className="col-12 col-md-6 p-4 rounded-4 mb-3" id="colored">
     <p className="fs-4 py-2">Welcome to Jokky Store, Your Smart Online Shopping Partner!</p>
     <span className="mx-1">
@@ -191,26 +192,28 @@ const Home = () => {
   </div>
   <div className="col-12 col-md-6">
     <img
-      src="images/'.jpg" /* Replace with your actual image */
-      alt="Jokky Store example"
+      src={process.env.PUBLIC_URL + "/images/shop.jpg"} 
+      alt="shop"
       className="form-control"
     />
     {/* Uncomment if you want to use video */}
     {/* <video
-      src="images/Black White.mp4"
+      src={process.env.PUBLIC_URL + "/images/Black White.mp4"}
       type="video/mp4"
       controls
       className="mx-2"
       width="300px"
     ></video> */}
   </div>
-        </div>
-        {/* About jokky end */}
+</div>
+{/* About jokky end */}
 
-        {/* FAQ Accordion Section */}
-        <div className="row my-4">
+
+      {/* FAQ Accordion Section */}
+<div className="row my-4">
   <div className="col col-12 col-md-8 col-lg-6 mx-auto">
     <div className="accordion w-100" id="accordionExample">
+
       {/* Accordion Item 1 */}
       <div className="accordion-item w-100">
         <h2 className="accordion-header">
@@ -366,7 +369,7 @@ const Home = () => {
         </div>
       </div>
 
-      {/* Accordion Item 7 (fixed typo collapseSeven) */}
+      {/* Accordion Item 7 */}
       <div className="accordion-item">
         <h2 className="accordion-header">
           <button
@@ -469,337 +472,332 @@ const Home = () => {
           </div>
         </div>
       </div>
+
     </div>
   </div>
 
+  {/* Image Section */}
   <div className="col">
     <div className="col d-none d-lg-block">
       <img
-        src="images/question.avif"
+        src={process.env.PUBLIC_URL + "/images/question.avif"}   // ✅ fixed path
         alt="Question"
         width="550px"
         className="d-none d-lg-block"
       />
     </div>
   </div>
-        </div>
-        {/* FAQ Accordion Section end */}
+</div>
+{/* FAQ Accordion Section end */}
 
 
-        <div className="rounded-5 py-5" id="colored">
-        <div className="row col-lg-mx-4 p-4 column-gap-3 justify-content-center">
-          <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3">
-            <span>
-              "I ordered a hoodie and it arrived in just 3 days. The material is soft and fits perfectly. I’ll definitely be shopping here again!"
-            </span>
-            <p className="mt-2">⭐⭐⭐⭐⭐</p>
-            <div className="row">
-              <div className="col d-flex column-gap-3">
-                <img src="images/girl-1.jpeg" alt="Amanda R." className="review-img" />
-                <p className="mt-3">
-                  <i>— Amanda R.</i>
-                </p>
-              </div>
-            </div>
-          </div>
 
-          <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
-            <span>
-              "Had a small issue with my order and they responded within hours. They fixed it right away and even gave me a discount code for next time. Very impressed!"
-            </span>
-            <p className="mt-2">⭐⭐⭐⭐⭐</p>
-            <div className="row">
-              <div className="col d-flex column-gap-3">
-                <img src="images/boy-1.jpeg" alt="Jason T." className="review-img" />
-                <p className="mt-3">
-                  <i>— Jason T.</i>
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
-            <span>
-              "I was worried about shopping online, but the checkout process was secure and smooth. I got order updates every step of the way."
-            </span>
-            <p className="mt-2">⭐⭐⭐⭐⭐</p>
-            <div className="row">
-              <div className="col d-flex column-gap-3">
-                <img src="images/girl-2.jpeg" alt="Lina M." className="review-img" />
-                <p className="mt-3">
-                  <i>— Lina M.</i>
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="row col-lg-mx-4 p-4 column-gap-3 justify-content-center">
-          <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3">
-            <span>
-              "The items looked just like the pictures and were great quality. It’s nice to find a store that’s both stylish and trustworthy."
-            </span>
-            <p className="mt-2">⭐⭐⭐⭐⭐</p>
-            <div className="row">
-              <div className="col d-flex column-gap-3">
-                <img src="images/boy-2.jpeg" alt="Derrick P." className="review-img" />
-                <p className="mt-3">
-                  <i>— Derrick P.</i>
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
-            <span>
-              "From browsing to delivery, everything was seamless. Great variety, great prices, and no issues at all."
-            </span>
-            <p className="mt-2">⭐⭐⭐⭐⭐</p>
-            <div className="row">
-              <div className="col d-flex column-gap-3">
-                <img src="images/girl-3.jpeg" alt="Sophie L." className="review-img" />
-                <p className="mt-3">
-                  <i>— Sophie L.</i>
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
-            <span>
-              "My order came neatly packed and with a thank-you note! It’s the little things that make me want to come back."
-            </span>
-            <p className="mt-2">⭐⭐⭐⭐⭐</p>
-            <div className="row">
-              <div className="col d-flex column-gap-3">
-                <img src="images/girl-5.webp" alt="Rachel W." className="review-img" />
-                <p className="mt-3">
-                  <i>— Rachel W.</i>
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="row col-lg-mx-4 p-4 column-gap-3 justify-content-center">
-          <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3">
-            <span>
-              "I was pleasantly surprised by the quality of the products. They looked better in person. I’ll be recommending this site to my friends."
-            </span>
-            <p className="mt-2">⭐⭐⭐⭐⭐</p>
-            <div className="row">
-              <div className="col d-flex column-gap-3">
-                <img src="images/boy-3.webp" alt="Marcus V." className="review-img" />
-                <p className="mt-3">
-                  <i>— Marcus V.</i>
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
-            <span>
-              "This was my first order, and I’m happy I chose this site. Secure checkout, real tracking, and everything arrived on time."
-            </span>
-            <p className="mt-2">⭐⭐⭐⭐⭐</p>
-            <div className="row">
-              <div className="col d-flex column-gap-3">
-                <img src="images/girl-4.jpeg" alt="Fatima K." className="review-img" />
-                <p className="mt-3">
-                  <i>— Fatima K.</i>
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
-            <span>
-              "What I love most is that the items actually look like what’s pictured on the site. No surprises. That’s rare these days!"
-            </span>
-            <p className="mt-2">⭐⭐⭐⭐⭐</p>
-            <div className="row">
-              <div className="col d-flex column-gap-3">
-                <img src="images/girl-6.jpg" alt="Ajoke J." className="review-img" />
-                <p className="mt-3">
-                  <i>— Ajoke J.</i>
-                </p>
-              </div>
-            </div>
-          </div>
+      <div className="rounded-5 py-5" id="colored">
+  <div className="row col-lg-mx-4 p-4 column-gap-3 justify-content-center">
+    <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3">
+      <span>
+        "I ordered a hoodie and it arrived in just 3 days. The material is soft and fits perfectly. I’ll definitely be shopping here again!"
+      </span>
+      <p className="mt-2">⭐⭐⭐⭐⭐</p>
+      <div className="row">
+        <div className="col d-flex column-gap-3">
+          <img src={`${process.env.PUBLIC_URL}/images/girl-1.jpeg`} alt="Amanda R." className="review-img" />
+          <p className="mt-3">
+            <i>— Amanda R.</i>
+          </p>
         </div>
       </div>
+    </div>
 
-      {/* Shop with confidence section */}
-      <div className="row justify-content-center py-5 px-lg-5 mx-1 my-4 rounded-5" id="colored">
-        <div className="col px-lg-5">
-          {[
-            {
-              title: "🛡️ Shop With Confidence",
-              text: "At Jokky Store, your safety and satisfaction are our top priorities. We understand how important it is to shop with peace of mind—and that’s exactly what we offer.",
-            },
-            {
-              title: "🔒 Secure Payments",
-              text: "We use trusted and encrypted payment gateways to protect your personal and financial information. Your data is never stored on our servers and is processed securely through industry-leading platforms like PayPal, Stripe, Shopify Payments, etc.",
-            },
-            {
-              title: "✅ Trusted Website",
-              text: "Our website is SSL-encrypted which means your connection is private and your data stays safe. We regularly update and monitor our site to ensure maximum security.",
-            },
-            {
-              title: "🚚 Reliable Delivery",
-              text: "We partner with trusted shipping carriers to ensure your order arrives safely and on time. You'll receive a tracking number as soon as your order ships, so you always know where your items are.",
-            },
-            {
-              title: "🤝 Customer Support You Can Count On",
-              text: "Got questions? Our friendly customer support team is here to help. Whether you need help with an order or just have a quick question, we’re only a message away.",
-            },
-            {
-              title: "💬 Real Reviews From Real Customers",
-              text: "Don’t just take our word for it—check out what our customers have to say! We’re proud to have built a reputation for great service and quality products.",
-            },
-            {
-              title: "💯 100% Satisfaction Guarantee",
-              text: "If you're not happy with your order, we offer easy returns and hassle-free exchanges. Your satisfaction means everything to us.",
-            },
-          ].map(({ title, text }, i, arr) => (
-            <div key={i} className="mx-lg-3 px-lg-5">
-              <div className="px-lg-5">
-                <h3>
-                  <strong>{title}</strong>
-                </h3>
-                <span>{text}</span>
-              </div>
-              <div className={`px-lg-5 py-4${i === arr.length - 1 ? " py-lg-4" : ""}`}>
-                {i !== arr.length - 1 && <hr />}
-              </div>
-            </div>
-          ))}
+    <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
+      <span>
+        "Had a small issue with my order and they responded within hours. They fixed it right away and even gave me a discount code for next time. Very impressed!"
+      </span>
+      <p className="mt-2">⭐⭐⭐⭐⭐</p>
+      <div className="row">
+        <div className="col d-flex column-gap-3">
+          <img src={`${process.env.PUBLIC_URL}/images/boy-1.jpeg`} alt="Jason T." className="review-img" />
+          <p className="mt-3">
+            <i>— Jason T.</i>
+          </p>
         </div>
       </div>
+    </div>
 
+    <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
+      <span>
+        "I was worried about shopping online, but the checkout process was secure and smooth. I got order updates every step of the way."
+      </span>
+      <p className="mt-2">⭐⭐⭐⭐⭐</p>
+      <div className="row">
+        <div className="col d-flex column-gap-3">
+          <img src={`${process.env.PUBLIC_URL}/images/girl-2.jpeg`} alt="Lina M." className="review-img" />
+          <p className="mt-3">
+            <i>— Lina M.</i>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div className="row col-lg-mx-4 p-4 column-gap-3 justify-content-center">
+    <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3">
+      <span>
+        "The items looked just like the pictures and were great quality. It’s nice to find a store that’s both stylish and trustworthy."
+      </span>
+      <p className="mt-2">⭐⭐⭐⭐⭐</p>
+      <div className="row">
+        <div className="col d-flex column-gap-3">
+          <img src={`${process.env.PUBLIC_URL}/images/boy-2.jpeg`} alt="Derrick P." className="review-img" />
+          <p className="mt-3">
+            <i>— Derrick P.</i>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
+      <span>
+        "From browsing to delivery, everything was seamless. Great variety, great prices, and no issues at all."
+      </span>
+      <p className="mt-2">⭐⭐⭐⭐⭐</p>
+      <div className="row">
+        <div className="col d-flex column-gap-3">
+          <img src={`${process.env.PUBLIC_URL}/images/girl-3.jpeg`} alt="Sophie L." className="review-img" />
+          <p className="mt-3">
+            <i>— Sophie L.</i>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
+      <span>
+        "My order came neatly packed and with a thank-you note! It’s the little things that make me want to come back."
+      </span>
+      <p className="mt-2">⭐⭐⭐⭐⭐</p>
+      <div className="row">
+        <div className="col d-flex column-gap-3">
+          <img src={`${process.env.PUBLIC_URL}/images/girl-5.webp`} alt="Rachel W." className="review-img" />
+          <p className="mt-3">
+            <i>— Rachel W.</i>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div className="row col-lg-mx-4 p-4 column-gap-3 justify-content-center">
+    <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3">
+      <span>
+        "I was pleasantly surprised by the quality of the products. They looked better in person. I’ll be recommending this site to my friends."
+      </span>
+      <p className="mt-2">⭐⭐⭐⭐⭐</p>
+      <div className="row">
+        <div className="col d-flex column-gap-3">
+          <img src={`${process.env.PUBLIC_URL}/images/boy-3.webp`} alt="Marcus V." className="review-img" />
+          <p className="mt-3">
+            <i>— Marcus V.</i>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
+      <span>
+        "This was my first order, and I’m happy I chose this site. Secure checkout, real tracking, and everything arrived on time."
+      </span>
+      <p className="mt-2">⭐⭐⭐⭐⭐</p>
+      <div className="row">
+        <div className="col d-flex column-gap-3">
+          <img src={`${process.env.PUBLIC_URL}/images/girl-4.jpeg`} alt="Fatima K." className="review-img" />
+          <p className="mt-3">
+            <i>— Fatima K.</i>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div className="col-12 my-2 bg-body rounded-5 p-4 col-md-4 col-sm-12 col-lg-3 col-lg-mt-3">
+      <span>
+        "What I love most is that the items actually look like what’s pictured on the site. No surprises. That’s rare these days!"
+      </span>
+      <p className="mt-2">⭐⭐⭐⭐⭐</p>
+      <div className="row">
+        <div className="col d-flex column-gap-3">
+          <img src={`${process.env.PUBLIC_URL}/images/girl-6.jpg`} alt="Ajoke J." className="review-img" />
+          <p className="mt-3">
+            <i>— Ajoke J.</i>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{/* Shop with confidence section */}
+<div className="row justify-content-center py-5 px-lg-5 mx-1 my-4 rounded-5" id="colored">
+  <div className="col px-lg-5">
+    {[
+      {
+        title: "🛡️ Shop With Confidence",
+        text: "At Jokky Store, your safety and satisfaction are our top priorities. We understand how important it is to shop with peace of mind—and that’s exactly what we offer.",
+      },
+      {
+        title: "🔒 Secure Payments",
+        text: "We use trusted and encrypted payment gateways to protect your personal and financial information. Your data is never stored on our servers and is processed securely through industry-leading platforms like PayPal, Stripe, Shopify Payments, etc.",
+      },
+      {
+        title: "✅ Trusted Website",
+        text: "Our website is SSL-encrypted which means your connection is private and your data stays safe. We regularly update and monitor our site to ensure maximum security.",
+      },
+      {
+        title: "🚚 Reliable Delivery",
+        text: "We partner with trusted shipping carriers to ensure your order arrives safely and on time. You'll receive a tracking number as soon as your order ships, so you always know where your items are.",
+      },
+      {
+        title: "🤝 Customer Support You Can Count On",
+        text: "Got questions? Our friendly customer support team is here to help. Whether you need help with an order or just have a quick question, we’re only a message away.",
+      },
+      {
+        title: "💬 Real Reviews From Real Customers",
+        text: "Don’t just take our word for it—check out what our customers have to say! We’re proud to have built a reputation for great service and quality products.",
+      },
+      {
+        title: "💯 100% Satisfaction Guarantee",
+        text: "If you're not happy with your order, we offer easy returns and hassle-free exchanges. Your satisfaction means everything to us.",
+      },
+    ].map(({ title, text }, i, arr) => (
+      <div key={i} className="mx-lg-3 px-lg-5">
+        <div className="px-lg-5">
+          <h3>
+            <strong>{title}</strong>
+          </h3>
+          <span>{text}</span>
+        </div>
+        <div className={`px-lg-5 py-4${i === arr.length - 1 ? " py-lg-4" : ""}`}>
+          {i !== arr.length - 1 && <hr />}
+        </div>
+      </div>
+    ))}
+  </div>
+</div>
 
       {/* Footer Start */}
-      <div className="row p-3 bg-primary text-white" id="footer">
-        <div className="col mx-3">
-          <div className="row">
-            <div className="col-md-6 mt-3 mx-4">
-              <h2 className="footer-title">JOKKY STORE</h2>
-            </div>
-          </div>
-          <div className="row mt-4">
-            <div className="col-12 col-md-3">
-              <h5 className="mx-4">SOCIAL</h5>
-              <ul className="footer-list">
-                <li>Facebook</li>
-                <li>Instagram</li>
-                <li>Twitter</li>
-                <li>Youtube</li>
-              </ul>
-            </div>
-            <div className="col-12 col-md-3">
-              <h5 className="mx-4">PAGES</h5>
-              <ul className="footer-list">
-                <li>
-                  <a href="index.html" className="footer-link">
-                    Home
-                  </a>
-                </li>
-                <li>
-                  <a href="aboutus.html" className="footer-link">
-                    About Us
-                  </a>
-                </li>
-                <li>
-                  <a href="programs.html" className="footer-link">
-                    Shop
-                  </a>
-                </li>
-                <li>
-                  <a href="news.html" className="footer-link">
-                    Contact-us
-                  </a>
-                </li>
-                <li>
-                  <a href="gallery.html" className="footer-link">
-                    Cast
-                  </a>
-                </li>
-              </ul>
-            </div>
-            <div className="col-12 col-md-3">
-              <h5 className="mx-4">PRODUCT</h5>
-              <ul className="footer-list">
-                <li>Electronics</li>
-                <li>Jewelry</li>
-                <li>Men’s clothing</li>
-                <li>Women’s clothing</li>
-              </ul>
-            </div>
-            <div className="col-12 col-md-3 footer-address">
-              <h5>ADDRESS</h5>
-              <span>Jokky Store, Lagos, Nigeria</span>
-              <span>Zip code-09863</span>
-              <span>+234 813-781-4901</span>
-              <span>jokkystore@email.com</span>
-              <span>
-                Address: No 7 Chief onukwe street, Lagos State, Nigeria.
-              </span>
-            </div>
-          </div>
-        </div>
+<div className="row p-3 bg-primary text-white" id="footer">
+  <div className="col mx-3">
+    <div className="row">
+      <div className="col-md-6 mt-3 mx-4">
+        <h2 className="footer-title">JOKKY STORE</h2>
       </div>
+    </div>
+    <div className="row mt-4">
+      <div className="col-12 col-md-3">
+        <h5 className="mx-4">SOCIAL</h5>
+        <ul className="footer-list">
+          <li>Facebook</li>
+          <li>Instagram</li>
+          <li>Twitter</li>
+          <li>Youtube</li>
+        </ul>
+      </div>
+      <div className="col-12 col-md-3">
+        <h5 className="mx-4">PAGES</h5>
+        <ul className="footer-list">
+          <li>
+            <a href="index.html" className="footer-link">Home</a>
+          </li>
+          <li>
+            <a href="aboutus.html" className="footer-link">About Us</a>
+          </li>
+          <li>
+            <a href="programs.html" className="footer-link">Shop</a>
+          </li>
+          <li>
+            <a href="news.html" className="footer-link">Contact-us</a>
+          </li>
+          <li>
+            <a href="gallery.html" className="footer-link">Cast</a>
+          </li>
+        </ul>
+      </div>
+      <div className="col-12 col-md-3">
+        <h5 className="mx-4">PRODUCT</h5>
+        <ul className="footer-list">
+          <li>Electronics</li>
+          <li>Jewelry</li>
+          <li>Men’s clothing</li>
+          <li>Women’s clothing</li>
+        </ul>
+      </div>
+      <div className="col-12 col-md-3 footer-address">
+        <h5>ADDRESS</h5>
+        <span>Jokky Store, Lagos, Nigeria</span>
+        <span>Zip code-09863</span>
+        <span>+234 813-781-4901</span>
+        <span>jokkystore@email.com</span>
+        <span>
+          Address: No 7 Chief onukwe street, Lagos State, Nigeria.
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
 
-      <div className="row column-gap-5 p-3 mb-2 bg-info text-dark">
-        <div className="col-12 col-md-4">
-          <h4>About Us</h4>
-          <div className="mt-3">
-            <span>
-              At Jokky Store, we make online shopping easy, secure, and
-              enjoyable. Whether you're looking for clothing, electronics,
-              groceries, we've got a wide range of quality products at
-              affordable prices.
-            </span>
-          </div>
-          <div className="mt-2">
-            <span>
-              We’re committed to fast delivery, secure payment, and top-notch
-              customer service. Your satisfaction is our priority, and we're
-              always here to help.
-            </span>
-          </div>
+<div className="row column-gap-5 p-3 mb-2 bg-info text-dark">
+  <div className="col-12 col-md-4">
+    <h4>About Us</h4>
+    <div className="mt-3">
+      <span>
+        At Jokky Store, we make online shopping easy, secure, and
+        enjoyable. Whether you're looking for clothing, electronics,
+        groceries, we've got a wide range of quality products at
+        affordable prices.
+      </span>
+    </div>
+    <div className="mt-2">
+      <span>
+        We’re committed to fast delivery, secure payment, and top-notch
+        customer service. Your satisfaction is our priority, and we're
+        always here to help.
+      </span>
+    </div>
+  </div>
+  <div className="col-12 col-md-4 mt-lg-5">
+    <p className="mt-5 newsletter-text">Subscribe to newsletter</p>
+    <div className="d-flex">
+      <input
+        className="form-control"
+        type="email"
+        placeholder="Your Email"
+      />
+      <button className="btn btn-success" type="submit">
+        Subscribe
+      </button>
+    </div>
+  </div>
+  <div className="col-12 col-md-2 d-none d-lg-block">
+    {["facebook", "instagram", "twitter", "youtube"].map((social) => (
+      <div className="row" key={social}>
+        <div className="col">
+          <img
+            src={`${process.env.PUBLIC_URL}/images/${social}.png`}  
+            alt={social}
+            className="img-fluid social-icon"
+          />
         </div>
-        <div className="col-12 col-md-4 mt-lg-5">
-          <p className="mt-5 newsletter-text">Subscribe to newsletter</p>
-          <div className="d-flex">
-            <input
-              className="form-control"
-              type="email"
-              placeholder="Your Email"
-            />
-            <button className="btn btn-success" type="submit">
-              Subscribe
-            </button>
-          </div>
-        </div>
-        <div className="col-12 col-md-2 d-none d-lg-block">
-          {["facebook", "instagram", "twitter", "youtube"].map((social) => (
-            <div className="row" key={social}>
-              <div className="col">
-                <img
-                  src={`images/${social}.png`}
-                  alt={social}
-                  className="img-fluid social-icon"
-                />
-              </div>
-              <div className="col">
-                <span></span>
-              </div>
-            </div>
-          ))}
+        <div className="col">
+          <span></span>
         </div>
       </div>
-      {/* Footer End */}
-        </div>
+    ))}
+  </div>
+</div>
+{/* Footer End */}
+
+
+
+      </div>
     )
 }
 

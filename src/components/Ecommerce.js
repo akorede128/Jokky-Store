@@ -67,13 +67,13 @@ const Ecommerce = () => {
                   </li>
                 
                   <li className="nav-item">
-                    <Link className="nav-link active" to="/Contact">
+                    <Link className="nav-link active" to="/contact">
                       Contact
                     </Link>
                   </li>
                 
                   <li className="nav-item">
-                    <Link className="nav-link active" aria-current="page" to="/Ecommerce">
+                    <Link className="nav-link active" aria-current="page" to="/ecommerce">
                       Shop
                     </Link>
                   </li>

@@ -1,0 +1,161 @@
+#footer{
+    /* background-color: darkblue; */
+    /* width: 100%;
+    height: 500px; */
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+    color: white;
+    /* position: absolute; */
+    /* margin-top: 40px; */
+}
+#colored{
+    background-color: whitesmoke;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* index.css */
+
+.navbar-brand-custom {
+  text-shadow: 4px 4px 5px red;
+  color: yellow;
+}
+
+.navbar-nav-custom {
+  --bs-scroll-height: 100px;
+  column-gap: 20px;
+}
+
+.email-span,
+.phone-span,
+.visit-span {
+  display: block;
+  font-weight: lighter;
+}
+
+.footer-title {
+  text-shadow: 4px 4px 5px red;
+  color: yellow;
+}
+
+.footer-list {
+  list-style-type: none;
+}
+
+.footer-link {
+  text-decoration: none;
+  color: white;
+}
+
+.footer-address span {
+  display: block;
+}
+
+.newsletter-text {
+  margin-bottom: -1px;
+}
+
+.social-icon {
+  width: 60px;
+}
+
+/* Example custom styles for carousel */
+
+.carousel-inner {
+  margin-top: 0.5rem; /* corresponds to mt-2 */
+}
+
+.mt-4 {
+  margin-top: 1.5rem !important;
+}
+
+.mt-2 {
+  margin-top: 0.5rem !important;
+}
+
+/* Add any additional styles you want */
+
+#colored {
+  /* Example styles; adjust as needed */
+  background-color: #f0f8ff; /* light blue background */
+  color: #333; /* text color */
+  /* add any padding/margin/rounded corners if needed */
+}
+
+#colored {
+  background-color: #f9f9f9; /* subtle background */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  /* any other custom styles */
+}
+
+/* Optional: tweak ul style inside #colored */
+#colored ul {
+  padding-left: 1.2rem;
+  list-style-type: disc;
+}
+
+/* Keep Bootstrap utilities or override if needed */
+
+
+/* Fix accordion max width and centering */
+.accordion {
+  max-width: 100%;
+}
+
+/* Add some margin below accordion items if needed */
+.accordion-item {
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive image tweaks */
+.d-none.d-lg-block img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Moved from inline styles */
+.review-img {
+  border-radius: 100px;
+  width: 60px;
+  height: 60px;
+}
+

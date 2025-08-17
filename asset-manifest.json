@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Jokky-Store/static/css/main.d4b32bc8.css",
+    "main.js": "/Jokky-Store/static/js/main.9f4dce9e.js",
+    "static/js/453.96453769.chunk.js": "/Jokky-Store/static/js/453.96453769.chunk.js",
+    "index.html": "/Jokky-Store/index.html",
+    "main.d4b32bc8.css.map": "/Jokky-Store/static/css/main.d4b32bc8.css.map",
+    "main.9f4dce9e.js.map": "/Jokky-Store/static/js/main.9f4dce9e.js.map",
+    "453.96453769.chunk.js.map": "/Jokky-Store/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d4b32bc8.css",
+    "static/js/main.9f4dce9e.js"
+  ]
+}

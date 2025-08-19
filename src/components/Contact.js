@@ -150,92 +150,95 @@ const Contact = () => {
 
       {/* Footer Start */}
       <div className="row p-3 bg-primary text-white" id="footer">
-        <div className="col mx-3">
-          <div className="row">
-            <div className="col-md-6 mt-3 mx-4">
-              <h2 className="footer-title">JOKKY STORE</h2>
-            </div>
-          </div>
-          <div className="row mt-4">
-            <div className="col-12 col-md-3">
-              <h5 className="mx-4">SOCIAL</h5>
-              <ul className="footer-list">
-                <li>Facebook</li>
-                <li>Instagram</li>
-                <li>Twitter</li>
-                <li>Youtube</li>
-              </ul>
-            </div>
-            <div className="col-12 col-md-3">
-              <h5 className="mx-4">PAGES</h5>
-              <ul className="footer-list">
-                <li><a href="/" className="footer-link">Home</a></li>
-                <li><a href="/about" className="footer-link">About Us</a></li>
-                <li><a href="/ecommerce" className="footer-link">Shop</a></li>
-                <li><a href="/contact" className="footer-link">Contact-us</a></li>
-                <li><a href="/cart" className="footer-link">Cart</a></li>
-              </ul>
-            </div>
-            <div className="col-12 col-md-3">
-              <h5 className="mx-4">PRODUCT</h5>
-              <ul className="footer-list">
-                <li>Electronics</li>
-                <li>Jewelry</li>
-                <li>Men’s clothing</li>
-                <li>Women’s clothing</li>
-              </ul>
-            </div>
-            <div className="col-12 col-md-3 footer-address">
-              <h5>ADDRESS</h5>
-              <span>Jokky Store, Lagos, Nigeria</span>
-              <span>Zip code-09863</span>
-              <span>+234 813-781-4901</span>
-              <span>jokkystore@email.com</span>
-              <span>Address: No 7 Chief Onukwe street, Lagos State, Nigeria.</span>
-            </div>
-          </div>
-        </div>
+  <div className="col mx-3">
+    <div className="row">
+      <div className="col-md-6 mt-3 mx-4">
+        <h2 className="footer-title">JOKKY STORE</h2>
       </div>
+    </div>
+    <div className="row mt-4">
+      <div className="col-12 col-md-3">
+        <h5 className="mx-4">SOCIAL</h5>
+        <ul className="footer-list">
+          <li>Facebook</li>
+          <li>Instagram</li>
+          <li>Twitter</li>
+          <li>Youtube</li>
+        </ul>
+      </div>
+      <div className="col-12 col-md-3">
+        <h5 className="mx-4">PAGES</h5>
+        <ul className="footer-list">
+          <li><a href="/" className="footer-link">Home</a></li>
+          <li><a href="/about" className="footer-link">About Us</a></li>
+          <li><a href="/ecommerce" className="footer-link">Shop</a></li>
+          <li><a href="/contact" className="footer-link">Contact-us</a></li>
+          <li><a href="/cart" className="footer-link">Cart</a></li>
+        </ul>
+      </div>
+      <div className="col-12 col-md-3">
+        <h5 className="mx-4">PRODUCT</h5>
+        <ul className="footer-list">
+          <li>Electronics</li>
+          <li>Jewelry</li>
+          <li>Men’s clothing</li>
+          <li>Women’s clothing</li>
+        </ul>
+      </div>
+      <div className="col-12 col-md-3 footer-address">
+        <h5 className="mx-4">ADDRESS</h5>
+        <ul className="footer-list">
+          <li>Jokky Store, Lagos, Nigeria</li>
+          <li>Zip code-09863</li>
+          <li>+234 813-781-4901</li>
+          <li>jokkystore@email.com</li>
+          <li>Address: No 7 Chief Onukwe street, Lagos State, Nigeria.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
 
-      <div className="row column-gap-5 p-3 mb-2 bg-info text-dark">
-        <div className="col-12 col-md-4">
-          <h4>About Us</h4>
-          <div className="mt-3">
-            <span>
-              At Jokky Store, we make online shopping easy, secure, and enjoyable. 
-              Whether you're looking for clothing, electronics, groceries, we've got 
-              a wide range of quality products at affordable prices.
-            </span>
-          </div>
-          <div className="mt-2">
-            <span>
-              We’re committed to fast delivery, secure payment, and top-notch customer service. 
-              Your satisfaction is our priority, and we're always here to help.
-            </span>
-          </div>
+<div className="row column-gap-5 p-3 mb-2 bg-info text-dark">
+  <div className="col-12 col-md-4">
+    <h4>About Us</h4>
+    <div className="mt-3">
+      <span>
+        At Jokky Store, we make online shopping easy, secure, and enjoyable. 
+        Whether you're looking for clothing, electronics, groceries, we've got 
+        a wide range of quality products at affordable prices.
+      </span>
+    </div>
+    <div className="mt-2">
+      <span>
+        We’re committed to fast delivery, secure payment, and top-notch customer service. 
+        Your satisfaction is our priority, and we're always here to help.
+      </span>
+    </div>
+  </div>
+  <div className="col-12 col-md-4 mt-lg-5">
+    <p className="mt-5 newsletter-text">Subscribe to newsletter</p>
+    <div className="d-flex">
+      <input className="form-control" type="email" placeholder="Your Email" />
+      <button className="btn btn-success" type="submit">Subscribe</button>
+    </div>
+  </div>
+  <div className="col-12 col-md-2 d-none d-lg-block">
+    {["facebook", "instagram", "twitter", "youtube"].map((social) => (
+      <div className="row" key={social}>
+        <div className="col">
+          <img
+            src={`${process.env.PUBLIC_URL}/images/${social}.png`}
+            alt={social}
+            className="img-fluid social-icon"
+          />
         </div>
-        <div className="col-12 col-md-4 mt-lg-5">
-          <p className="mt-5 newsletter-text">Subscribe to newsletter</p>
-          <div className="d-flex">
-            <input className="form-control" type="email" placeholder="Your Email" />
-            <button className="btn btn-success" type="submit">Subscribe</button>
-          </div>
-        </div>
-        <div className="col-12 col-md-2 d-none d-lg-block">
-          {["facebook", "instagram", "twitter", "youtube"].map((social) => (
-            <div className="row" key={social}>
-              <div className="col">
-                <img
-                  src={`${process.env.PUBLIC_URL}/images/${social}.png`}
-                  alt={social}
-                  className="img-fluid social-icon"
-                />
-              </div>
-              <div className="col"><span></span></div>
-            </div>
-          ))}
-        </div>
+        <div className="col"><span></span></div>
       </div>
+    ))}
+  </div>
+</div>
+
       {/* Footer End */}
     </div>
   );
